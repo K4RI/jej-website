@@ -305,6 +305,12 @@
 			},
 			{
 				"name": "kilomètre 25",
+				"location": "pantin (seine-saint-denis)",
+				"url": "https://lesgrandesserres.com/",
+				"visited": 0
+			},
+			{
+				"name": "les grandes serres",
 				"location": "paris",
 				"url": "https://www.kilometre25.fr/",
 				"visited": 0
